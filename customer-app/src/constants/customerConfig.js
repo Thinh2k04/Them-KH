@@ -33,7 +33,7 @@ export const ADMIN_CODE_MAP = {
   ADCUONG: 'Nguyễn Đăng Cương',
   ADTEST: 'Admin Test',
   ADVINH: 'Phan Quanh Vinh',
-  ADDAI: 'Hồ Quang Đại'
+  ADDAI: 'Hồ Thanh Đại'
 }
 
 // Product categories and their checkbox fields
